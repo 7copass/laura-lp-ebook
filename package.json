@@ -1,0 +1,12 @@
+{
+  "name": "lp-laura-ebook",
+  "version": "1.0.0",
+  "description": "Landing Page - Planejamento de Marketing 2026 para Lojas de iPhone e Tecnologia",
+  "scripts": {
+    "dev": "npx serve .",
+    "start": "npx serve ."
+  },
+  "keywords": ["landing-page", "ebook", "marketing"],
+  "author": "",
+  "license": "ISC"
+}
